@@ -1,6 +1,6 @@
 ```
 $ whoami
-dlock — 22 years in software, mass fraction spent breaking and rebuilding things
+Hossam Saraya — 22 years in software, mass fraction spent breaking and rebuilding things
 ```
 
 cto & co-founder at [nickai](https://getnick.ai) — the agentic operating system for trading. build, deploy, and orchestrate autonomous trading agents across crypto, stocks, and prediction markets. backed by galaxy.
