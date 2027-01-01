@@ -2,7 +2,8 @@
 
 Engineer and CTO. Production systems at scale.
 
-I've spent 22 years designing and running fast, reliable production systems at scale across trading, logistics, and DeFi. I'm co-founder and CTO at [Nick AI](https://getnick.ai); earlier I co-founded ILLA and KEOM Protocol, and led architecture handling ~3 million monthly users at elmenus.
+I've spent 22 years designing and running fast, reliable production systems at scale across trading, logistics, fintech and DeFi. I'm co-founder and CTO at [Nick AI](https://getnick.ai); earlier I co-founded ILLA and KEOM Protocol, and led architecture handling ~3 million monthly users at elmenus.
+
 
 I still love hacking on things, too: reverse engineering a DeepCool cooler's LCD or building my own email client in Rust.
 
